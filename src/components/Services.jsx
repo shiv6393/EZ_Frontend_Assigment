@@ -14,7 +14,7 @@ const Services = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* ---------- Heading ---------- */}
+     
       <div
         className="absolute text-center"
         style={{
@@ -32,7 +32,7 @@ const Services = () => {
         The storyboard reveals the breadth of our craft.
       </div>
 
-      {/* ---------- Decorative Bar Under Heading ---------- */}
+      
       <img
         src="/Vector 5.svg"
         alt="Decorative Bar"
@@ -46,7 +46,7 @@ const Services = () => {
         }}
       />
 
-      {/* ---------- Cards Section ---------- */}
+      
       <div
         className="absolute flex justify-center gap-16"
         style={{
@@ -55,7 +55,7 @@ const Services = () => {
           transform: "translateX(-50%)",
         }}
       >
-        {/* ---------- Card 1 ---------- */}
+       
         <div
           className="relative bg-white shadow-lg"
           style={{
@@ -69,9 +69,9 @@ const Services = () => {
             src="/Frame 31.png"
             alt="Film Production"
             
-            // className="w-full h-[420px] object-cover rounded-none"
+            
           />
-          {/* Tape */}
+        
           <img
             src="/tape.png"
             alt="Tape"
@@ -84,17 +84,10 @@ const Services = () => {
               transform: "translateX(-50%) rotate(-2deg)",
             }}
           />
-          {/* Image */}
-          {/* <img
-            src="/Frame 31.png"
-            alt="Film Production"
-            
-            // className="w-full h-[420px] object-cover rounded-none"
-          /> */}
-          {/* Label */}
+         
         </div>
 
-        {/* ---------- Card 2 ---------- */}
+        
         <div
           className="relative bg-white shadow-lg"
           style={{
@@ -119,12 +112,12 @@ const Services = () => {
           <img
             src="/Frame 31 (1).png"
             alt="Branding"
-            // className="w-full h-[420px] object-cover rounded-none"
+           
           />
 
         </div>
 
-        {/* ---------- Card 3 ---------- */}
+        
         <div
           className="relative bg-white shadow-lg"
           style={{
@@ -149,13 +142,13 @@ const Services = () => {
           <img
             src="/Frame 31 (2).png"
             alt="Art Curation"
-            // className="w-full h-[420px] object-cover rounded-none"
+           
           />
       
         </div>
       </div>
 
-      {/* ---------- Bottom Decorative Border ---------- */}
+     
       <img
         src="/Frame 33 (1).svg"
         alt="Bottom Decorative Border"

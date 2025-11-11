@@ -10,18 +10,18 @@ const AboutUs = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* ---------- Page Wrapper ---------- */}
+     
       <div className="relative max-w-[1600px] mx-auto px-10 py-20">
-        {/* ---------- Main Content Row ---------- */}
+       
         <div className="flex flex-col md:flex-row justify-between items-start gap-16">
-          {/* ---------- LEFT SIDE ---------- */}
+          
           <div className="flex-1 space-y-8">
-            {/* Heading */}
+            
             <h2 className="text-3xl md:text-4xl font-serif text-[#0F3255] leading-snug">
               A montage of familiar faces and names.
             </h2>
 
-            {/* Paragraph */}
+          
             <p className="text-base text-gray-700 leading-relaxed max-w-[560px]">
               Some stories come from the biggest names. <br />
               Others begin with bold, rising voices. <br />
@@ -29,13 +29,13 @@ const AboutUs = () => {
               creating, and building stories that matter.
             </p>
 
-            {/* ---------- Stats Section (Updated) ---------- */}
+            
             <div className="flex flex-wrap  mt-16 justify-start">
-              {/* Card 1 */}
+             
               <div
                 className="relative shadow-lg text-center transform rotate-[-5deg] transition-transform hover:-translate-y-2 duration-300"
                 style={{
-                  backgroundImage: "url('/paper-texture.png')", // 🔹 Export this from Figma
+                  backgroundImage: "url('/paper-texture.png')", 
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                   width: "200px",
@@ -51,7 +51,7 @@ const AboutUs = () => {
                 </div>
               </div>
 
-              {/* Card 2 */}
+              
               <div
                 className="relative shadow-lg text-center transform rotate-[2deg] transition-transform hover:-translate-y-2 duration-300"
                 style={{
@@ -61,7 +61,7 @@ const AboutUs = () => {
                   width: "200px",
                   height: "180px",
                   boxShadow: "0 8px 15px rgba(0, 0, 0, 0.15)",
-                  marginTop: "20px", // slight staggered effect
+                  marginTop: "20px", 
                 }}
               >
                 <div className="absolute inset-0 flex flex-col items-center justify-center">
@@ -72,7 +72,7 @@ const AboutUs = () => {
                 </div>
               </div>
 
-              {/* Card 3 */}
+              
               <div
                 className="relative shadow-lg text-center transform rotate-[-3deg] transition-transform hover:-translate-y-2 duration-300"
                 style={{
@@ -94,9 +94,9 @@ const AboutUs = () => {
             </div>
           </div>
 
-          {/* ---------- RIGHT SIDE ---------- */}
+          
           <div className="flex-1 text-center md:text-right space-y-10">
-            {/* Cursive Text */}
+            
             <p className="text-xl md:text-2xl italic font-serif text-[#0F3255] leading-relaxed max-w-[600px] mx-auto">
               Every project is more than just a brief – <br />
               it’s a new chapter waiting to be written. <br />
@@ -104,7 +104,7 @@ const AboutUs = () => {
               connect, and endure.
             </p>
 
-            {/* Illustration */}
+            
             <div className="flex justify-center md:justify-end">
               <img
   src="/mountain.png"
@@ -113,8 +113,8 @@ const AboutUs = () => {
   style={{
     width: "500px",
     height: "auto",
-    top: "400px",  // distance from bottom edge
-    right: "30px",   // distance from right edge
+    top: "400px",  
+    right: "30px",   
   }}
 />
 
@@ -123,7 +123,7 @@ const AboutUs = () => {
         </div>
       </div>
 
-      {/* ---------- Floating Brand Logos (Single Image) ---------- */}
+      
       <div
         className="absolute flex justify-center items-center"
         style={{
@@ -136,13 +136,13 @@ const AboutUs = () => {
         }}
       >
         <img
-          src="/Group 10.png" // 🔹 your single combined brand image
+          src="/Group 10.png" 
           alt="Brand Logos"
           className="w-full h-full object-contain"
         />
       </div>
 
-      {/* ---------- Bottom Fade ---------- */}
+      
       <div className="absolute bottom-0 left-0 w-full h-[100px] bg-gradient-to-t from-[#FDD0C1] to-transparent"></div>
     </section>
   );

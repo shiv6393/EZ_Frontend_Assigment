@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 
 const ContactForm = () => {
-  // 🔹 State variables
+  
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -11,23 +11,23 @@ const ContactForm = () => {
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
 
-  // 🔹 Handle input change
+
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  // 🔹 Validate email format
+
   const validateEmail = (email) => {
     return /\S+@\S+\.\S+/.test(email);
   };
 
-  // 🔹 Handle form submission
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
     setSuccess("");
 
-    // 🔸 Frontend Validation
+ 
     if (!formData.name || !formData.email || !formData.phone || !formData.message) {
       setError("All fields are required.");
       return;
@@ -65,10 +65,10 @@ const ContactForm = () => {
         backgroundAttachment: "fixed",
       }}
     >
-      {/* ---------- Main Container ---------- */}
+
       <div className="relative max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-20 lg:py-28 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
 
-        {/* ---------- Left Text Box ---------- */}
+       
         <div className="relative z-10 flex justify-center lg:justify-end">
           <div
             className="bg-[#FFF9F5CC] backdrop-blur-sm p-8 sm:p-10 lg:p-12 rounded-md shadow-md border border-white/30 max-w-xl w-full"
@@ -83,7 +83,7 @@ const ContactForm = () => {
           </div>
         </div>
 
-        {/* ---------- Right Form Section ---------- */}
+        
         <div className="relative z-20 flex justify-center lg:justify-start">
           <div
             className="rounded-md shadow-lg flex flex-col items-center p-8 sm:p-10 lg:p-12 w-full max-w-lg"
@@ -93,7 +93,7 @@ const ContactForm = () => {
               backgroundPosition: "center",
             }}
           >
-            {/* Heading */}
+      
             <div className="text-center mb-8">
               <h2
                 className="font-['Halant'] text-[#0F3255] text-[30px] font-normal"
@@ -140,7 +140,7 @@ const ContactForm = () => {
                 className="w-full p-3 rounded-md border border-gray-300 bg-white text-[#0F3255] placeholder-gray-600 resize-none focus:outline-none focus:ring-2 focus:ring-[#F15D2B]"
               ></textarea>
 
-              {/* Submit Button */}
+             
               <button
                 type="submit"
                 className="w-full bg-[#F15D2B] text-white py-3 px-6 rounded-full text-lg font-medium hover:bg-[#d84a1f] transition mt-4"
@@ -148,12 +148,12 @@ const ContactForm = () => {
                 Submit
               </button>
 
-              {/* Error / Success Messages */}
+         
               {error && <p className="text-red-600 text-center mt-3">{error}</p>}
               {success && <p className="text-green-600 text-center mt-3">{success}</p>}
             </form>
 
-            {/* Contact Info */}
+            
             <div className="text-center text-sm mt-6 text-[#0F3255] font-medium">
               <p>wewrite@varnanfilms.co.in | +91 95719 85467</p>
             </div>
@@ -161,7 +161,7 @@ const ContactForm = () => {
         </div>
       </div>
 
-      {/* ---------- Decorative Elements ---------- */}
+     
       <img
         src="/Footer Vector (2).png"
         alt="Bottom Left Mandala"

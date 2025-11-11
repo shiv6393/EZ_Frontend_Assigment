@@ -20,12 +20,12 @@ export default function Navbar() {
 
   return (
     <>
-      {/* MAIN NAVBAR */}
+      
       <nav className="fixed top-0 left-0 w-full z-50 bg-[#FFFBFB]/80 backdrop-blur-lg border-b border-[#0F3255]/20 shadow-sm">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between h-20 lg:h-24">
 
-            {/* LOGO */}
+          
             <a href="/" className="flex-shrink-0">
               <img
                 src="/VFilms Logo.png"
@@ -35,7 +35,7 @@ export default function Navbar() {
               />
             </a>
 
-            {/* DESKTOP NAV */}
+            
             <div className="hidden lg:flex items-center space-x-10">
               {navLinks.map((link) => (
                 <button
@@ -47,7 +47,7 @@ export default function Navbar() {
                 </button>
               ))}
 
-              {/* ✅ FIXED “Let’s Talk” BUTTON */}
+             
               <button
                 onClick={() => navigate("/LetsTalk")}
                 className="flex items-center gap-2 bg-[#d14529] text-white px-6 py-3 rounded-full text-base font-medium hover:bg-[#b83c21] transition-all duration-300 shadow-lg hover:shadow-xl"
@@ -57,7 +57,7 @@ export default function Navbar() {
               </button>
             </div>
 
-            {/* MOBILE TOGGLE */}
+            
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="lg:hidden p-2 rounded-lg hover:bg-[#0F3255]/5 transition"
@@ -72,7 +72,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* MOBILE MENU */}
+      
         <div
           className={`fixed inset-x-0 top-20 bg-[#FFFBFB]/95 backdrop-blur-xl border-b border-[#0F3255]/20 shadow-2xl transition-all duration-500 ease-in-out ${
             isOpen
@@ -94,7 +94,7 @@ export default function Navbar() {
               </button>
             ))}
 
-            {/* ✅ MOBILE “Let’s Talk” BUTTON */}
+            
             <button
               onClick={() => {
                 setIsOpen(false);
@@ -109,7 +109,7 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* Body padding */}
+      
       <style jsx global>{`
         body {
           padding-top: 80px;

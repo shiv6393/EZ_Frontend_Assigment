@@ -12,9 +12,7 @@ const Service1 = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* ---------- NAVBAR ---------- */}
-    
-      {/* ---------- PAGE TITLE ---------- */}
+     
       <div
         className="absolute text-center"
         style={{
@@ -36,7 +34,7 @@ const Service1 = () => {
         </h2>
       </div>
 
-      {/* ---------- Decorative Underline ---------- */}
+     
       <img
         src="/Vector 5.svg"
         alt="Underline"
@@ -50,7 +48,7 @@ const Service1 = () => {
         }}
       />
 
-      {/* ---------- BACK BUTTON ---------- */}
+      
       <button
         className="absolute text-[#F15D2B] border border-[#F15D2B] rounded-full font-medium hover:bg-[#F15D2B] hover:text-white transition"
         style={{
@@ -63,7 +61,7 @@ const Service1 = () => {
         ← Back
       </button>
 
-      {/* ---------- FILM IMAGE CARD ---------- */}
+      
       <div
         className="absolute bg-white border-2 border-[#0F3255] shadow-lg text-center"
         style={{
@@ -83,7 +81,6 @@ const Service1 = () => {
         </p>
       </div>
 
-      {/* ---------- DESCRIPTION SECTION ---------- */}
       <div
         className="absolute text-left leading-relaxed"
         style={{
@@ -122,8 +119,7 @@ const Service1 = () => {
         </button>
       </div>
 
-      {/* ---------- DECORATIVE ICONS ---------- */}
-      {/* Left Camera Icon */}
+     
       <img
         src="/cam1.png"
         alt="Camera Icon"
@@ -136,7 +132,7 @@ const Service1 = () => {
         }}
       />
 
-      {/* Right Film Reel */}
+      
       <img
         src="/filmreel.png"
         alt="Film Reel Icon"
@@ -149,7 +145,7 @@ const Service1 = () => {
         }}
       />
 
-      {/* Center Tape Reel */}
+      
       <img
         src="/filmicon2.png"
         alt="Tape Reel Icon"
@@ -162,7 +158,7 @@ const Service1 = () => {
         }}
       />
 
-      {/* Bottom Tripod Icon */}
+      
       <img
         src="/tripod.png"
         alt="Tripod Icon"
@@ -175,7 +171,7 @@ const Service1 = () => {
         }}
       />
 
-      {/* ---------- BOTTOM DECORATIVE BORDER ---------- */}
+      
       <img
         src="/bottom-bar.png"
         alt="Bottom Decorative Border"

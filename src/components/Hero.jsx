@@ -12,7 +12,7 @@ import { Menu } from "lucide-react";
 export default function Hero() {
   return (
     <>
-      {/* HERO SECTION - FULLY RESPONSIVE */}
+      
       <section
         className="relative w-full min-h-screen bg-[#FDD0C1] text-gray-800 overflow-hidden flex flex-col justify-center items-center px-6 py-16 md:py-0"
         style={{
@@ -22,10 +22,10 @@ export default function Hero() {
           backgroundAttachment: "fixed",
         }}
       >
-        {/* Decorative Border */}
+       
         <div className="absolute inset-0 border-[8px] md:border-[12px] border-[#f4c2a2] opacity-20 pointer-events-none"></div>
 
-        {/* Mobile Menu Icon */}
+       
         <div className="absolute top-8 right-6 md:hidden z-50">
           <Menu className="w-8 h-8 text-[#0e2236]" />
         </div>
@@ -37,11 +37,11 @@ export default function Hero() {
           <div className="w-10 h-[2px] bg-[#0e2236]"></div>
         </div> */}
 
-        {/* Mandala + Logo Container */}
+        
         <div className="relative w-full max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-0">
-          {/* Left: Mandala + Logo */}
+          
           <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[565px] lg:h-[565px] flex-shrink-0">
-            {/* Mandala Background */}
+           
             <div
               className="absolute inset-0 bg-no-repeat bg-contain bg-center opacity-30"
               style={{
@@ -49,7 +49,7 @@ export default function Hero() {
               }}
             ></div>
 
-            {/* Logo */}
+           
             <img
               src="/VFilms Logo.png"
               alt="VFilms Logo"
@@ -57,9 +57,9 @@ export default function Hero() {
             />
           </div>
 
-          {/* Right: Text Content */}
+          
           <div className="flex flex-col gap-6 lg:gap-8 max-w-xl text-center lg:text-left">
-            {/* Main Heading */}
+           
             <h1
               className="text-[#0F3255] italic leading-tight font-['Island_Moments'] 
                            text-4xl sm:text-5xl md:text-6xl lg:text-6xl 
@@ -70,7 +70,7 @@ export default function Hero() {
               <br className="hidden sm:block" /> their voice and form
             </h1>
 
-            {/* Subheading */}
+           
             <p
               className="text-[#d14529] font-medium font-['Playfair_Display'] 
                            text-2xl sm:text-3xl md:text-4xl"
@@ -78,7 +78,7 @@ export default function Hero() {
               Films . Brands . Art
             </p>
 
-            {/* Paragraph */}
+        
             <p
               className="text-gray-700 leading-relaxed font-['Inter'] 
                            text-sm sm:text-base md:text-lg 
@@ -95,7 +95,7 @@ export default function Hero() {
         </div>
       </section>
 
-      {/* OTHER SECTIONS - Keep them responsive too */}
+     
       <div className="w-full">
         <TeamSection />
         <AboutUs />

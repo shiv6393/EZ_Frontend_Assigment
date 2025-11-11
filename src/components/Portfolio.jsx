@@ -11,7 +11,7 @@ const HighlightReel = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* ---------- Heading Section ---------- */}
+      
       <div className="text-center mb-8 mt-10">
         <h2
           style={{
@@ -37,7 +37,7 @@ const HighlightReel = () => {
         </p>
       </div>
 
-      {/* ---------- Left Camera Illustration ---------- */}
+     
       <img
         src="/leftcam.svg"
         alt="Vintage Camera"
@@ -50,7 +50,7 @@ const HighlightReel = () => {
         }}
       />
 
-      {/* ---------- Unified Film Frame Container ---------- */}
+     
       <div
         className="absolute flex justify-center items-center"
         style={{
@@ -60,7 +60,7 @@ const HighlightReel = () => {
           left: "369px",
         }}
       >
-        {/* ---------- Left Frame + Arrow ---------- */}
+       
         <div
           className="absolute left-0 flex justify-center items-center"
           style={{
@@ -88,7 +88,7 @@ const HighlightReel = () => {
           />
         </div>
 
-        {/* ---------- Center Video Thumbnail ---------- */}
+       
         <div
           className="relative flex justify-center items-center z-10"
           style={{
@@ -105,7 +105,7 @@ const HighlightReel = () => {
           />
         </div>
 
-        {/* ---------- Right Frame + Arrow ---------- */}
+       
         <div
           className="absolute right-0 flex justify-center items-center"
           style={{
@@ -134,7 +134,7 @@ const HighlightReel = () => {
         </div>
       </div>
 
-      {/* ---------- Right Decorative Mandala ---------- */}
+     
       <img
         src="/decorative.png"
         alt="Right Pattern"
@@ -148,16 +148,7 @@ const HighlightReel = () => {
         }}
       />
 
-      {/* ---------- Bottom Decorative Border ---------- */}
-      {/* <img
-        src="/decorative.png"
-        alt="Bottom Border"
-        className="absolute bottom-0 left-0 w-full"
-        style={{
-          height: "113px",
-          objectFit: "cover",
-        }}
-      /> */}
+      
     </section>
   );
 };

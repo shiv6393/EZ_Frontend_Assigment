@@ -1,9 +1,8 @@
 import React from "react";
-import { useNavigate } from "react-router-dom"; // ✅ Import React Router hook
+import { useNavigate } from "react-router-dom"; 
 
 const StoriesSection = () => {
-  const navigate = useNavigate(); // ✅ Initialize navigation
-
+  const navigate = useNavigate(); 
   return (
     <section
       className="relative w-full min-h-screen overflow-hidden bg-[#FDD0C1] text-gray-800"
@@ -13,10 +12,10 @@ const StoriesSection = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* Background Border */}
+      
       <div className="absolute inset-0 border-[12px] border-[#f4c2a2] opacity-20 pointer-events-none"></div>
 
-      {/* Left Tilted Note */}
+    
       <div
         className="absolute bg-[#FFFDFB] shadow-lg p-6 italic text-[#103255] hidden lg:block"
         style={{
@@ -37,7 +36,7 @@ const StoriesSection = () => {
         </p>
       </div>
 
-      {/* Mobile version of the note */}
+      
       <div className="lg:hidden absolute top-8 left-1/2 -translate-x-1/2 w-[90%] max-w-md bg-[#FFFDFB] shadow-lg p-6 italic text-[#103255] text-center transform -rotate-3">
         <p className="text-base leading-relaxed">
           Some craft films. Some build brands. Some curate art. We bring it all
@@ -50,7 +49,7 @@ const StoriesSection = () => {
         </p>
       </div>
 
-      {/* India Gate */}
+     
       <img
         src="/indiagate.png"
         alt="India Gate"
@@ -68,7 +67,7 @@ const StoriesSection = () => {
         className="lg:hidden absolute bottom-10 left-1/2 -translate-x-1/2 w-64 h-auto object-contain"
       />
 
-      {/* Branding Experts Label */}
+     
       <div className="absolute hidden lg:block" style={{ top: "330px", left: "600px" }}>
         <img
           src="/Vector (2).svg"
@@ -92,7 +91,7 @@ const StoriesSection = () => {
         </div>
       </div>
 
-      {/* Center Card */}
+      
       <div
         className="absolute flex flex-col items-center justify-center rounded-xl hidden lg:flex"
         style={{
@@ -112,7 +111,7 @@ const StoriesSection = () => {
             Take a closer look at the stories V bring to life.
           </p>
           <button
-            onClick={() => navigate("/highlight-reel")} // ✅ Navigate to Highlight Reel
+            onClick={() => navigate("/highlight-reel")} 
             className="mt-6 bg-[#F15D2B] text-white px-8 py-3 rounded-full text-lg font-medium hover:bg-[#d84a1f] transition"
             style={{ position: "relative", left: "30px" }}
           >
@@ -121,7 +120,7 @@ const StoriesSection = () => {
         </div>
       </div>
 
-      {/* Mobile Center Card */}
+    
       <div className="lg:hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] max-w-md flex flex-col items-center">
         <img
           src="/Group 2.svg"
@@ -132,14 +131,14 @@ const StoriesSection = () => {
           Take a closer look at the stories V bring to life.
         </p>
         <button
-          onClick={() => navigate("/highlight-reel")} // ✅ Navigate on click
+          onClick={() => navigate("/highlight-reel")} 
           className="mt-6 bg-[#F15D2B] text-white px-8 py-3 rounded-full text-lg font-medium hover:bg-[#d84a1f] transition"
         >
           View Portfolio
         </button>
       </div>
 
-      {/* Film Makers Label */}
+     
       <div
         className="absolute hidden lg:flex flex-col items-center italic text-[22px]"
         style={{
@@ -155,7 +154,7 @@ const StoriesSection = () => {
         />
       </div>
 
-      {/* Art Curators Label */}
+
       <div
         className="absolute hidden xl:flex flex-col items-center italic text-[22px]"
         style={{

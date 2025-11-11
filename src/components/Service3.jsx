@@ -11,7 +11,6 @@ const Service3 = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* ---------- NAVBAR ---------- */}
       <header
         className="flex items-center justify-between border-b border-[#0F3255] bg-[#FFF7F6CC] backdrop-blur-sm absolute top-0 left-0 px-20"
         style={{
@@ -19,7 +18,7 @@ const Service3 = () => {
           height: "103px",
         }}
       >
-        {/* Left Logo */}
+       
         <div className="flex items-center">
           <img
             src="/VFilms Logo.png"
@@ -32,7 +31,7 @@ const Service3 = () => {
           />
         </div>
 
-        {/* Right Menu Icon */}
+       
         <div>
           <img
             src="/menu-icon.png"
@@ -45,7 +44,7 @@ const Service3 = () => {
         </div>
       </header>
 
-      {/* ---------- PAGE TITLE ---------- */}
+      
       <div
         className="absolute text-center"
         style={{
@@ -67,7 +66,7 @@ const Service3 = () => {
         </h2>
       </div>
 
-      {/* ---------- Decorative Underline ---------- */}
+      
       <img
         src="/heading-bar.png"
         alt="Underline"
@@ -81,7 +80,7 @@ const Service3 = () => {
         }}
       />
 
-      {/* ---------- BACK BUTTON ---------- */}
+      
       <button
         className="absolute text-[#F15D2B] border border-[#F15D2B] rounded-full font-medium hover:bg-[#F15D2B] hover:text-white transition"
         style={{
@@ -94,7 +93,6 @@ const Service3 = () => {
         ← Back
       </button>
 
-      {/* ---------- ART CURATION IMAGE CARD ---------- */}
       <div
         className="absolute bg-white border-2 border-[#0F3255] shadow-lg text-center"
         style={{
@@ -112,7 +110,7 @@ const Service3 = () => {
         <p className="text-[#0F3255] text-lg font-serif py-2">Art Curation</p>
       </div>
 
-      {/* ---------- DESCRIPTION SECTION ---------- */}
+      
       <div
         className="absolute text-left leading-relaxed"
         style={{
@@ -156,8 +154,7 @@ const Service3 = () => {
         </button>
       </div>
 
-      {/* ---------- DECORATIVE ICONS ---------- */}
-      {/* Bottom-Left Art Tools Icon */}
+      
       <img
         src="/art-tools.png"
         alt="Art Tools Icon"
@@ -170,7 +167,7 @@ const Service3 = () => {
         }}
       />
 
-      {/* Right Frame Icon */}
+     
       <img
         src="/frame-icon.png"
         alt="Frame Icon"
@@ -183,7 +180,7 @@ const Service3 = () => {
         }}
       />
 
-      {/* Middle Icon on right side */}
+      
       <img
         src="/pattern-icon.png"
         alt="Pattern Icon"
@@ -196,7 +193,7 @@ const Service3 = () => {
         }}
       />
 
-      {/* Bottom Art Gallery Icon */}
+     
       <img
         src="/gallery-icon.png"
         alt="Gallery Icon"
@@ -209,7 +206,7 @@ const Service3 = () => {
         }}
       />
 
-      {/* ---------- BOTTOM DECORATIVE BORDER ---------- */}
+      
       <img
         src="/bottom-bar.png"
         alt="Bottom Decorative Border"

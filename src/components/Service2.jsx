@@ -11,7 +11,7 @@ const Service2 = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* ---------- NAVBAR ---------- */}
+     
       <header
         className="flex items-center justify-between border-b border-[#0F3255] bg-[#FFF7F6CC] backdrop-blur-sm absolute top-0 left-0 px-20"
         style={{
@@ -19,7 +19,7 @@ const Service2 = () => {
           height: "103px",
         }}
       >
-        {/* Left Logo */}
+       
         <div className="flex items-center">
           <img
             src="/VFilms Logo.png"
@@ -32,7 +32,7 @@ const Service2 = () => {
           />
         </div>
 
-        {/* Right Menu Icon */}
+       
         <div>
           <img
             src="/menu-icon.png"
@@ -45,7 +45,6 @@ const Service2 = () => {
         </div>
       </header>
 
-      {/* ---------- PAGE TITLE ---------- */}
       <div
         className="absolute text-center"
         style={{
@@ -67,7 +66,7 @@ const Service2 = () => {
         </h2>
       </div>
 
-      {/* ---------- Decorative Underline ---------- */}
+      
       <img
         src="/heading-bar.png"
         alt="Underline"
@@ -81,7 +80,7 @@ const Service2 = () => {
         }}
       />
 
-      {/* ---------- BACK BUTTON ---------- */}
+    
       <button
         className="absolute text-[#F15D2B] border border-[#F15D2B] rounded-full font-medium hover:bg-[#F15D2B] hover:text-white transition"
         style={{
@@ -94,7 +93,7 @@ const Service2 = () => {
         ← Back
       </button>
 
-      {/* ---------- BRANDING IMAGE CARD ---------- */}
+     
       <div
         className="absolute bg-white border-2 border-[#0F3255] shadow-lg text-center"
         style={{
@@ -112,7 +111,7 @@ const Service2 = () => {
         <p className="text-[#0F3255] text-lg font-serif py-2">Branding</p>
       </div>
 
-      {/* ---------- DESCRIPTION SECTION ---------- */}
+     
       <div
         className="absolute text-left leading-relaxed"
         style={{
@@ -157,8 +156,8 @@ const Service2 = () => {
         </button>
       </div>
 
-      {/* ---------- DECORATIVE ICONS ---------- */}
-      {/* Bottom-Left Grid Icon */}
+     
+     
       <img
         src="/grid-icon.png"
         alt="Grid Icon"
@@ -171,7 +170,7 @@ const Service2 = () => {
         }}
       />
 
-      {/* Right Star Badge Icon */}
+      
       <img
         src="/badge-star.png"
         alt="Star Badge Icon"
@@ -184,7 +183,7 @@ const Service2 = () => {
         }}
       />
 
-      {/* Middle Icon on right side */}
+     
       <img
         src="/list-icon.png"
         alt="List Icon"
@@ -197,7 +196,7 @@ const Service2 = () => {
         }}
       />
 
-      {/* Bottom Medal Icon */}
+     
       <img
         src="/award-icon.png"
         alt="Award Icon"
@@ -210,7 +209,7 @@ const Service2 = () => {
         }}
       />
 
-      {/* ---------- BOTTOM DECORATIVE BORDER ---------- */}
+     
       <img
         src="/bottom-bar.png"
         alt="Bottom Decorative Border"
